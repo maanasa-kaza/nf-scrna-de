@@ -1,0 +1,8 @@
+# Conda environment for the Part B notebooks (filled in on Day 13).
+# Planned: Scanpy, harmonypy, CellTypist, decoupler, papermill, JupyterLab,
+# plus an R kernel (IRkernel) with DESeq2, apeglm, fgsea and msigdbr.
+name: nf-scrna-de-analysis
+channels:
+  - conda-forge
+  - bioconda
+dependencies: []
